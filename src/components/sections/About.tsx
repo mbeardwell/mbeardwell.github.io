@@ -2,7 +2,7 @@ import Section from "@components/Section";
 import CountUp from "@components/CountUp";
 import { useReveal } from "@hooks/useReveal";
 import { JSX, useEffect, useState } from "react";
-import { getStats } from "src/stats";
+import { fallback, getStats } from "src/stats";
 
 type Stats = {
 	username: string;
@@ -33,13 +33,13 @@ export default function About(): JSX.Element {
 				<div ref={r2} className="grid grid-cols-1 sm:grid-cols-3 gap-8">
 					{[
 						{
-							val: stats?.topPercentage ?? 2,
+							val: stats?.topPercentage ?? fallback.topPercentage,
 							prefix: "Top ",
 							suffix: "%",
 							label: "Global Ranking — TryHackMe",
 						},
 						{
-							val: stats?.completedRoomsNumber ?? 114,
+							val: stats?.completedRoomsNumber ?? fallback.completedRoomsNumber,
 							prefix: "",
 							suffix: "",
 							label: "Rooms completed (100+ hrs) — TryHackMe",

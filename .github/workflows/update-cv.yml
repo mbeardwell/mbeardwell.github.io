@@ -5,8 +5,12 @@ permissions:
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 0 * * *" # Every midnight UTC
+  push:
+    branches:
+      - main
+    paths:
+      - stats.json
+      - src/cv/**
 
 jobs:
   build-and-deploy:

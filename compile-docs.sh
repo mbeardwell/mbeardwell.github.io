@@ -38,11 +38,10 @@ if grep -q 'disable ghostscript format types' /etc/ImageMagick-6/policy.xml 2>/d
 fi
 
 # Fetch stats
-stats_json=$(cat "${ROOT_DIR}/public/thm/thm.json") || { echo "Error: public/thm/thm.json not found"; exit 1; }
-percentage=$(echo "${stats_json}" | jq ".data.topPercentage")
-badges=$(echo "${stats_json}" | jq ".data.badgesNumber")
-rooms=$(echo "${stats_json}" | jq ".data.completedRoomsNumber")
-today=$(date +"%d/%m/%Y")
+stats_json=$(cat "${ROOT_DIR}/stats.json") || { echo "Error: stats.json not found"; exit 1; }
+percentage=$(echo "${stats_json}" | jq ".topPercentage")
+badges=$(echo "${stats_json}" | jq ".badgesNumber")
+rooms=$(echo "${stats_json}" | jq ".completedRoomsNumber")
 
 # Fetch colours
 color_surface=$(jq -r ".surface" "${COLORS_FILE}" | sed "s/^#//")
@@ -53,7 +52,6 @@ injectVars() { # Inject stats and colours into .tex
     sed -e "s|__PERCENTAGE__|${percentage}|" \
     -e "s|__BADGES__|${badges}|" \
     -e "s|__ROOMS__|${rooms}|" \
-    -e "s|__UPDATED__|${today}|" \
     -e "s|__SURFACE__|${color_surface}|" \
     -e "s|__ACCENT__|${color_accent}|" \
     "$1" > "$2"
