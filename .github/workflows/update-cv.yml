@@ -11,6 +11,7 @@ on:
     paths:
       - stats.json
       - src/cv/**
+      - compile-docs.sh
 
 jobs:
   build-and-deploy:

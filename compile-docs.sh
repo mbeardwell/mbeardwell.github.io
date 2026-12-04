@@ -64,3 +64,13 @@ compile() { # TeX -> PDF
         exit 1
     }
 }
+
+# Compile TeX files and screenshot them
+mkdir -p "${ROOT_DIR}/public/docs/cv"
+for i in "${!INPUT[@]}"; do
+    injectVars "${INPUT_TEX[$i]}" "${OUTPUT_TEX[$i]}"
+    compile "${OUTPUT_TEX[$i]}"
+    mv "${OUTPUT_TEX[$i]%.*}.pdf" "${PDF_OUTPUT_PATHS[$i]}" || exit 1
+    convert -density 300 "${PDF_OUTPUT_PATHS[$i]}[0]" -background white -alpha remove -alpha off "${PDF_OUTPUT_PATHS[$i]%.*}.png" ||
+        echo "Warn: no preview image for ${PDF_OUTPUT_PATHS[$i]}"
+done
