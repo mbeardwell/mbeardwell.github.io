@@ -68,8 +68,7 @@ export default function About(): JSX.Element {
 							Open to volunteer cybersecurity projects, peer collaboration, and
 							skill-building work.
 						</strong>{" "}
-						Not seeking paid roles — currently focused on Security+ and health
-						recovery.
+						Not seeking paid roles — currently focused on Security+.
 					</p>
 					<div className="flex flex-col gap-4">
 						<p className="text-[15px] leading-[1.8] text-[var(--mu)]">
