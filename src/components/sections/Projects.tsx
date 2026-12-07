@@ -56,7 +56,7 @@ const PROJECTS: ProjectProps[] = [
 		title: "Python Port Scanner: ActiveReconLite",
 		tags: ["Python", "Networking", "Recon"],
 		description:
-			"TCP connect port scanner using multiprocessing — validates user input, grabs banners, and writes results to file. Demonstrates socket programming, argparse, regex, and parallel scanning.",
+			"TCP connect port scanner using multiprocessing, validates user input, grabs banners, and writes results to file. Demonstrates socket programming, argparse, regex, and parallel scanning.",
 		link: "https://github.com/mbeardwell/active-recon-lite",
 	},
 	{

@@ -36,13 +36,13 @@ export default function About(): JSX.Element {
 							val: stats?.topPercentage ?? fallback.topPercentage,
 							prefix: "Top ",
 							suffix: "%",
-							label: "Global Ranking — TryHackMe",
+							label: "Global Ranking, TryHackMe",
 						},
 						{
 							val: stats?.completedRoomsNumber ?? fallback.completedRoomsNumber,
 							prefix: "",
 							suffix: "",
-							label: "Rooms completed (100+ hrs) — TryHackMe",
+							label: "Rooms completed (100+ hrs), TryHackMe",
 						},
 						{
 							val: 1,
@@ -68,7 +68,7 @@ export default function About(): JSX.Element {
 							Open to volunteer cybersecurity projects, peer collaboration, and
 							skill-building work.
 						</strong>{" "}
-						Not seeking paid roles — currently focused on Security+.
+						Not seeking paid roles, currently focused on Security+.
 					</p>
 					<div className="flex flex-col gap-4">
 						<p className="text-[15px] leading-[1.8] text-[var(--mu)]">
