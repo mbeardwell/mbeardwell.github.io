@@ -511,7 +511,7 @@
 			"faqs": [
 				{
 					"question": "What’s the foundation of networking I need to know for cybersecurity?",
-					"answer": "This room introduces you to IP addresses, routing, DNS, and ports—everything you need to grasp how data moves online. It’s essential for both red and blue teams."
+					"answer": "This room introduces you to IP addresses, routing, DNS, and ports, everything you need to grasp how data moves online. It’s essential for both red and blue teams."
 				},
 				{
 					"question": "Why do cyber professionals care so much about protocols?",
@@ -519,7 +519,7 @@
 				},
 				{
 					"question": "What’s the easiest way to understand the OSI model?",
-					"answer": "The room uses practical analogies and visual breakdowns to teach the OSI layers—making a notoriously dry topic actually digestible!"
+					"answer": "The room uses practical analogies and visual breakdowns to teach the OSI layers, making a notoriously dry topic actually digestible!"
 				},
 				{
 					"question": "Can I use this knowledge in real SOC or pentesting jobs?",
@@ -2049,7 +2049,7 @@
 			"faqs": [
 				{
 					"question": "What’s the cyber kill chain and how is it used in cybersecurity?",
-					"answer": "The room introduces the Lockheed Martin kill chain model, showing how attacks progress in stages—reconnaissance, delivery, exploitation, and so on."
+					"answer": "The room introduces the Lockheed Martin kill chain model, showing how attacks progress in stages, reconnaissance, delivery, exploitation, and so on."
 				},
 				{
 					"question": "How can defenders use the kill chain model effectively?",
@@ -2061,7 +2061,7 @@
 				},
 				{
 					"question": "Can I map incidents to the kill chain stages?",
-					"answer": "Absolutely. This room includes exercises where you identify which part of the chain specific actions belong to—giving you practical context for incident response."
+					"answer": "Absolutely. This room includes exercises where you identify which part of the chain specific actions belong to, giving you practical context for incident response."
 				},
 				{
 					"question": "Is knowledge of the kill chain relevant for SOC roles or blue team certs?",
@@ -2281,7 +2281,7 @@
 				},
 				{
 					"question": "What are some practical Windows system administration tasks?",
-					"answer": "In this room, you’ll learn how to manage user accounts, work with the file system, and perform system tasks like configuring services, managing permissions, and understanding file structures—all fundamental for IT and cybersecurity professionals."
+					"answer": "In this room, you’ll learn how to manage user accounts, work with the file system, and perform system tasks like configuring services, managing permissions, and understanding file structures, all fundamental for IT and cybersecurity professionals."
 				},
 				{
 					"question": "How do I navigate the Windows file system?",
@@ -2379,7 +2379,7 @@
 				},
 				{
 					"question": "How do I know which cybersecurity path fits me?",
-					"answer": "The room includes career mapping exercises and descriptions of each type of role—so you can figure out what fits your strengths and interests."
+					"answer": "The room includes career mapping exercises and descriptions of each type of role, so you can figure out what fits your strengths and interests."
 				},
 				{
 					"question": "Do I need to be technical to work in cyber?",
@@ -2391,7 +2391,7 @@
 				},
 				{
 					"question": "Does it explain what certs are worth getting?",
-					"answer": "Yes! The room covers certifications matched to each role type—so you know what’s useful whether you want to be an analyst, hacker, or manager."
+					"answer": "Yes! The room covers certifications matched to each role type, so you know what’s useful whether you want to be an analyst, hacker, or manager."
 				}
 			],
 			"userCompleted": true,
@@ -2565,7 +2565,7 @@
 			"faqs": [
 				{
 					"question": "What is 'defensive security' and how is it different?",
-					"answer": "Defensive security is about protecting systems from attacks—think firewalls, detection systems, and blue team strategies. This room helps you see the attack from the defender’s point of view."
+					"answer": "Defensive security is about protecting systems from attacks, think firewalls, detection systems, and blue team strategies. This room helps you see the attack from the defender’s point of view."
 				},
 				{
 					"question": "Is this room beginner-friendly for blue team roles?",
@@ -2577,7 +2577,7 @@
 				},
 				{
 					"question": "How close is this to what SOC analysts actually do?",
-					"answer": "Very close—especially the mindset part. You’ll walk through how alerts are generated, and how to trace an incident back to its source."
+					"answer": "Very close, especially the mindset part. You’ll walk through how alerts are generated, and how to trace an incident back to its source."
 				},
 				{
 					"question": "Does it help for blue team certifications?",
@@ -3027,7 +3027,7 @@
 			"faqs": [
 				{
 					"question": "What does 'offensive security' even mean?",
-					"answer": "Offensive security is all about thinking like an attacker—learning how to find vulnerabilities before the bad guys do. This room introduces the mindset and tools used by ethical hackers and red teams."
+					"answer": "Offensive security is all about thinking like an attacker, learning how to find vulnerabilities before the bad guys do. This room introduces the mindset and tools used by ethical hackers and red teams."
 				},
 				{
 					"question": "Is this room good if I'm curious about ethical hacking?",
@@ -3043,7 +3043,7 @@
 				},
 				{
 					"question": "Does this help for OSCP or other certs?",
-					"answer": "Yes—this room lays the groundwork for certs like OSCP, eJPT, and PNPT, which all involve offensive techniques and attacker methodologies."
+					"answer": "Yes, this room lays the groundwork for certs like OSCP, eJPT, and PNPT, which all involve offensive techniques and attacker methodologies."
 				}
 			],
 			"userCompleted": true,
@@ -3991,7 +3991,7 @@
 			"faqs": [
 				{
 					"question": "What exactly is the Pyramid of Pain and why does it matter?",
-					"answer": "This room teaches you about the Pyramid of Pain model, which helps defenders understand what kind of indicators (like IPs, hashes, tools) are harder for attackers to change. The goal is to shift focus up the pyramid—because blocking identifiers like adversary tactics is more effective than just blocking an IP."
+					"answer": "This room teaches you about the Pyramid of Pain model, which helps defenders understand what kind of indicators (like IPs, hashes, tools) are harder for attackers to change. The goal is to shift focus up the pyramid, because blocking identifiers like adversary tactics is more effective than just blocking an IP."
 				},
 				{
 					"question": "How do you identify TTPs (tactics, techniques, and procedures) using this concept?",
@@ -3999,7 +3999,7 @@
 				},
 				{
 					"question": "Can you practically use this model in a SOC environment?",
-					"answer": "In real-world Security Operations Centers, analysts use the Pyramid to build better alerts and detection rules. This room gives examples of how to map alerts against different levels—making your detection more proactive."
+					"answer": "In real-world Security Operations Centers, analysts use the Pyramid to build better alerts and detection rules. This room gives examples of how to map alerts against different levels, making your detection more proactive."
 				},
 				{
 					"question": "What’s the difference between hunting for hash values vs. detecting tool behavior?",
@@ -4007,7 +4007,7 @@
 				},
 				{
 					"question": "Will knowing the Pyramid of Pain help me with certifications like Security+ or MITRE ATT&CK?",
-					"answer": "Definitely! Both Security+ and frameworks like MITRE ATT&CK emphasize detecting attacker behavior. This room teaches the core concept of climbing the pyramid—vital knowledge for both certification and real-world threat detection."
+					"answer": "Definitely! Both Security+ and frameworks like MITRE ATT&CK emphasize detecting attacker behavior. This room teaches the core concept of climbing the pyramid, vital knowledge for both certification and real-world threat detection."
 				}
 			],
 			"userCompleted": false,
@@ -6401,7 +6401,7 @@
 				},
 				{
 					"question": "What tools will I use for penetration testing?",
-					"answer": "In this room, you'll learn how to use tools like Nmap for scanning networks, Burp Suite for web vulnerability scanning, and Metasploit for automating exploitation tasks—key tools for penetration testers."
+					"answer": "In this room, you'll learn how to use tools like Nmap for scanning networks, Burp Suite for web vulnerability scanning, and Metasploit for automating exploitation tasks, key tools for penetration testers."
 				},
 				{
 					"question": "How do I conduct a vulnerability assessment?",
@@ -7145,7 +7145,7 @@
 			"cloud": false,
 			"faqs": [
 				{
-					"question": "I'm totally new—how does networking actually work?",
+					"question": "I'm totally new, how does networking actually work?",
 					"answer": "This room breaks it down from scratch. It shows how computers talk to each other using IP addresses, ports, and protocols. Super beginner-friendly!"
 				},
 				{
@@ -7154,7 +7154,7 @@
 				},
 				{
 					"question": "Do I need to know coding or Linux for this?",
-					"answer": "Nope—this room is all about concepts and visualizations. You’ll pick up how packets, routers, and DNS work without needing a terminal."
+					"answer": "Nope, this room is all about concepts and visualizations. You’ll pick up how packets, routers, and DNS work without needing a terminal."
 				},
 				{
 					"question": "Can I do this before other TryHackMe rooms?",
@@ -7803,7 +7803,7 @@
 			"faqs": [
 				{
 					"question": "What will I be able to do after this room?",
-					"answer": "You’ll confidently use the terminal, read directories, understand file paths, and start chaining commands together—key skills for hacking and administration."
+					"answer": "You’ll confidently use the terminal, read directories, understand file paths, and start chaining commands together, key skills for hacking and administration."
 				}
 			],
 			"userCompleted": true,
@@ -7882,7 +7882,7 @@
 			"faqs": [
 				{
 					"question": "Do I need to know coding before learning Linux?",
-					"answer": "Not at all. This room teaches Linux from the ground up—no coding required. It’s all about getting comfortable with the command line."
+					"answer": "Not at all. This room teaches Linux from the ground up, no coding required. It’s all about getting comfortable with the command line."
 				}
 			],
 			"userCompleted": true,
@@ -7986,7 +7986,7 @@
 			"faqs": [
 				{
 					"question": "Is Linux really that important in cybersecurity?",
-					"answer": "Absolutely. Most servers and hacking tools run on Linux. This room shows you the essentials—like navigating the shell, working with files, and managing permissions."
+					"answer": "Absolutely. Most servers and hacking tools run on Linux. This room shows you the essentials, like navigating the shell, working with files, and managing permissions."
 				}
 			],
 			"userCompleted": true,
@@ -8950,7 +8950,7 @@
 				"comments": [
 					"Hi Noraj, thanks for your patience in the time it's taken to get this approved. This looks like a nice, interactive room. Please note that our guidelines have changed since this room was submitted, but given the age, I'm using the old ones for this. We're really trying to avoid reoccurring themes (especially cryptography CTF's) (https://tryhackme.helpjuice.com/room-creation/the-room-review-proccess). Because it's nicely interactive and involves a lot more than just cracking passwords this is okay in this case, just please note this for any future content (: ",
 					"Apologies, the room that we had on using custom wordlists (which is what I think this room really needs) has been removed from the site. Because of this, I think the room needs to be re-designed with a focus on educating users on how to make custom wordlists and some of the great tools that you've referenced/used; rather than having it as a CTF/Challenge room. I appreciate the time you've put into this room and it's a nice idea with the scenarios and custom wordlists, we just have no educational content for that just yet. Please feel free to reach out to me (CMNatic) if you'd like me to discuss anything further (: All the best! ~CMNatic",
-					"Nicely done! I like how you presented options rather than focus on one tool or one way to get the job done. Unfortunately, I'm going to reject it for the time being for a few things.     Changes:    Task 2 #3 —- Haiti returned multiple results and there was no answer needed. Was this intended?     Task 3 #3 —- Most users should already have rockyou downloaded and if they use the THM AttackBox it's in /usr/share/wordlists/ so they don't need to download it again. Maybe a disclaimer first to check if they have it comes with kali and parrot images or chose another wordlist for Task 3. Not a huge deal but just looking out for people with low download bandwidth.    Task 4 #2 —-  Could you provide a URL to the SecLists repo https://github.com/danielmiessler/SecLists#install     Task 4 #2 —-Reword and simplify to avoid confusion. I'm not trying to be a pain... just thinking as if a complete beginner would be doing this. Something like 'you could run locate john.conf to find where the configuration file is and create john-local.conf in the same directory.     Task 6 —- I like the concept for the hints but could you upload a VM with the password advisor site running on a web server rather than github please? Change wording a little: \"The scenario are located on a website: Password advisor, each advice match one of the following hash (in the same order).\" to \"The scenarios are located on the website: Password advisor, each piece of advice matches one of the following hashes (in the same order).\"  It's up to you but I think it would spice it up a little if you had to directory bust for the password advisor page. Just a thought though. Once those things are done please resubmit the room and I'll take another look.      If you have questions or concerns, feel free to dm me on discord - briskets or message me on THM. Thanks!",
+					"Nicely done! I like how you presented options rather than focus on one tool or one way to get the job done. Unfortunately, I'm going to reject it for the time being for a few things.     Changes:    Task 2 #3, - Haiti returned multiple results and there was no answer needed. Was this intended?     Task 3 #3, - Most users should already have rockyou downloaded and if they use the THM AttackBox it's in /usr/share/wordlists/ so they don't need to download it again. Maybe a disclaimer first to check if they have it comes with kali and parrot images or chose another wordlist for Task 3. Not a huge deal but just looking out for people with low download bandwidth.    Task 4 #2, -  Could you provide a URL to the SecLists repo https://github.com/danielmiessler/SecLists#install     Task 4 #2, -Reword and simplify to avoid confusion. I'm not trying to be a pain... just thinking as if a complete beginner would be doing this. Something like 'you could run locate john.conf to find where the configuration file is and create john-local.conf in the same directory.     Task 6, - I like the concept for the hints but could you upload a VM with the password advisor site running on a web server rather than github please? Change wording a little: \"The scenario are located on a website: Password advisor, each advice match one of the following hash (in the same order).\" to \"The scenarios are located on the website: Password advisor, each piece of advice matches one of the following hashes (in the same order).\"  It's up to you but I think it would spice it up a little if you had to directory bust for the password advisor page. Just a thought though. Once those things are done please resubmit the room and I'll take another look.      If you have questions or concerns, feel free to dm me on discord - briskets or message me on THM. Thanks!",
 					"I'm done testing the cracking challenges. That was fun and I think others will enjoy it as well. I think it would be worth adding some room tags for 'wordlists', 'wordlist generation' etc and maybe add something in the room subtitle about wordlist creation ('Advanced cracking hashes challenges'). I'm thinking to rate it medium unless the final approver thinks otherwise. Given it has a lot of good walkthrough content I would hate to see the room be passed over because of it being rated hard. Just pm me on discord when you're finished uploading the VM so I can make sure the server is good etc.     \nThe only other few things would be to move https://rtfm.re/en/sponsors to a static page on the webserver vm upload you're working on so everything is contained. Also, could you take out the word 'bullshit' from task 9. It doesn't bother me but want to keep things PG-13 :D Thanks and good job!",
 					"Thanks for making the changes and adding the VM. I'm going to submit this for final approval. I look forward to future submissions! - briskets"
 				]
@@ -9226,11 +9226,11 @@
 			"faqs": [
 				{
 					"question": "How can I go beyond basic Nmap scans?",
-					"answer": "This room digs into more advanced Nmap options like NSE scripts, service/version detection, and timing controls—perfect for those who already know 'nmap -sV' and want to go deeper."
+					"answer": "This room digs into more advanced Nmap options like NSE scripts, service/version detection, and timing controls, perfect for those who already know 'nmap -sV' and want to go deeper."
 				},
 				{
 					"question": "What kind of scripts can I run using Nmap NSE?",
-					"answer": "You’ll explore the power of Nmap Scripting Engine (NSE)—from brute-forcing passwords to discovering known vulnerabilities. The room walks through real examples step-by-step."
+					"answer": "You’ll explore the power of Nmap Scripting Engine (NSE), from brute-forcing passwords to discovering known vulnerabilities. The room walks through real examples step-by-step."
 				},
 				{
 					"question": "Is learning advanced Nmap useful in penetration testing?",
@@ -9238,7 +9238,7 @@
 				},
 				{
 					"question": "How can I optimize Nmap scans for speed and stealth?",
-					"answer": "The room shows how to adjust scan timing and evade detection—ideal if you’re operating in environments where avoiding IDS detection is important."
+					"answer": "The room shows how to adjust scan timing and evade detection, ideal if you’re operating in environments where avoiding IDS detection is important."
 				},
 				{
 					"question": "Does this help in OSCP or other certification prep?",
